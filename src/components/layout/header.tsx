@@ -6,6 +6,7 @@ import { useState } from 'react';
 import { Logo } from '@/components/logo';
 import { Button } from '@/components/ui/button';
 import type { MouseEvent } from 'react';
+import { smoothScrollTo } from '@/lib/smooth-scroll';
 
 const navLinks = [
   { href: '#home', label: 'Home' },
@@ -27,10 +28,7 @@ export function Header() {
     if (isMenuOpen) {
       setIsMenuOpen(false);
     }
-    const targetElement = document.querySelector(href);
-    if (targetElement) {
-      targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+    smoothScrollTo(href);
   };
 
   return (
