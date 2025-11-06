@@ -42,7 +42,7 @@ export function Contact() {
   }
 
   const contactDetails = [
-      { icon: MapPin, title: 'Corporate Office', detail: 'House-1, Road-1, Sector-1, Uttara, Dhaka-1230' },
+      { icon: MapPin, title: 'Corporate Office', detail: '121 (4th Floor) Jibon Bima Bhaban Motijheel, Dhaka-1000' },
       { icon: Phone, title: 'Call Us', detail: '+88 019 66636666 / +88 017 11209891' },
       { icon: Mail, title: 'Email Us', detail: 'info@entertechltd.com' },
   ]

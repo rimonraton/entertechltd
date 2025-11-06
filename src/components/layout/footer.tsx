@@ -2,8 +2,8 @@ import { Logo } from '@/components/logo';
 import { Github, Linkedin, Twitter } from 'lucide-react';
 
 export function Footer() {
-  const corporateOffice = 'House-1, Road-1, Sector-1, Uttara, Dhaka-1230, Bangladesh';
-  const projectOffice = 'Level-4, 34, Kemal Ataturk Avenue, Banani, Dhaka-1213, Bangladesh';
+  const corporateOffice = '121 (4th Floor) Jibon Bima Bhaban Motijheel, Dhaka-1000';
+  const projectOffice = 'Rupali Insurance Bhaban (6th Floor), 7, Rajuk Avenue Motijheel, Dhaka -1000';
   const phones = ['+88 019 66636666', '+88 017 11209891'];
   const email = 'info@entertechltd.com';
 
