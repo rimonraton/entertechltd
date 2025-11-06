@@ -3,7 +3,7 @@ import { Eye, Target, Zap } from 'lucide-react';
 
 export function About() {
   return (
-    <section id="about" className="py-20 md:py-32 bg-background">
+    <section id="about" className="py-20 md:py-32 bg-secondary">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-headline font-bold">About Entertech</h2>
@@ -22,7 +22,7 @@ export function About() {
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          <Card className="text-center">
+          <Card className="text-center hover:shadow-lg transition-shadow duration-300">
             <CardHeader>
               <div className="mx-auto bg-primary/10 text-primary p-3 rounded-full w-fit">
                 <Target className="h-8 w-8" />
@@ -35,7 +35,7 @@ export function About() {
               </p>
             </CardContent>
           </Card>
-          <Card className="text-center">
+          <Card className="text-center hover:shadow-lg transition-shadow duration-300">
             <CardHeader>
               <div className="mx-auto bg-primary/10 text-primary p-3 rounded-full w-fit">
                 <Zap className="h-8 w-8" />
@@ -48,7 +48,7 @@ export function About() {
               </p>
             </CardContent>
           </Card>
-          <Card className="text-center md:col-span-2 lg:col-span-1">
+          <Card className="text-center md:col-span-2 lg:col-span-1 hover:shadow-lg transition-shadow duration-300">
              <CardHeader>
               <div className="mx-auto bg-primary/10 text-primary p-3 rounded-full w-fit">
                 <Eye className="h-8 w-8" />

@@ -23,7 +23,7 @@ const clientsData = [
 
 export function Clients() {
   return (
-    <section id="clients" className="py-20 md:py-32 bg-card">
+    <section id="clients" className="py-20 md:py-32 bg-secondary">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-headline font-bold">Our Clients</h2>
@@ -47,7 +47,7 @@ export function Clients() {
               </TableHeader>
               <TableBody>
                 {clientsData.map((client, index) => (
-                  <TableRow key={index}>
+                  <TableRow key={index} className="hover:bg-muted/50">
                     <TableCell className="font-medium">{client.expertise}</TableCell>
                     <TableCell>{client.name}</TableCell>
                     <TableCell>{client.industry}</TableCell>

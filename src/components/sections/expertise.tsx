@@ -1,5 +1,5 @@
 import { Badge } from '@/components/ui/badge';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent } from '@/components/ui/card';
 
 const expertiseData = {
   "Analysis and Design": ["Object Oriented Analysis and Design (OOAD)", "UML", "Rational Rose", "SaaS", "Design Pattern", "Agile Scrum"],
@@ -17,7 +17,7 @@ const expertiseData = {
 
 export function Expertise() {
   return (
-    <section id="expertise" className="py-20 md:py-32 bg-background">
+    <section id="expertise" className="py-20 md:py-32 bg-card">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-headline font-bold">Technical Expertise</h2>
@@ -25,7 +25,7 @@ export function Expertise() {
             We are proficient in a wide array of modern technologies to build robust and scalable solutions.
           </p>
         </div>
-        <Card>
+        <Card className="shadow-lg">
           <CardContent className="p-6">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10">
               {Object.entries(expertiseData).map(([category, skills]) => (
