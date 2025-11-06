@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    --background: 0 0% 96.1%; /* #F5F5F5 */
+    --background: 0 0% 98%; /* Lighter gray */
     --foreground: 240 10% 3.9%;
     --card: 0 0% 100%;
     --card-foreground: 240 10% 3.9%;
@@ -12,7 +12,7 @@
     --popover-foreground: 240 10% 3.9%;
     --primary: 210 95% 45%; /* Based on #2E9AFE */
     --primary-foreground: 0 0% 100%;
-    --secondary: 240 4.8% 95.9%;
+    --secondary: 210 30% 96.1%; /* Soft Blue */
     --secondary-foreground: 240 5.9% 10%;
     --muted: 240 4.8% 95.9%;
     --muted-foreground: 240 3.8% 46.1%;
@@ -29,6 +29,11 @@
     --chart-4: 43 74% 66%;
     --chart-5: 27 87% 67%;
     --radius: 0.5rem;
+    
+    --background-about: 210 30% 96.1%; /* Soft Blue */
+    --background-services: 145 25% 95.1%; /* Soft Green */
+    --background-expertise: 30 80% 95.1%; /* Soft Orange */
+    --background-clients: 260 40% 96.1%; /* Soft Purple */
   }
  
   .dark {
@@ -56,6 +61,11 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+
+    --background-about: 210 15% 12%;
+    --background-services: 145 15% 12%;
+    --background-expertise: 30 20% 12%;
+    --background-clients: 260 15% 12%;
   }
 }
 

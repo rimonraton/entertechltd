@@ -23,7 +23,7 @@ const clientsData = [
 
 export function Clients() {
   return (
-    <section id="clients" className="py-20 md:py-32 bg-secondary">
+    <section id="clients" className="py-20 md:py-32" style={{ backgroundColor: 'hsl(var(--background-clients))' }}>
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-headline font-bold">Our Clients</h2>
