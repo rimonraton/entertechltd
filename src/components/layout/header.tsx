@@ -32,7 +32,7 @@ export function Header() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex h-20 items-center justify-between">
           <Link href="#home" className="flex-shrink-0" onClick={handleLinkClick}>
-            <Logo className="h-8 w-auto" />
+            <Logo className="h-10 w-auto" />
           </Link>
           <nav className="hidden md:flex md:space-x-8">
             {navLinks.map((link) => (
